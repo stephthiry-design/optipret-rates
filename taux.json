@@ -1,0 +1,37 @@
+{
+  "updated_at": "14/12/2026",
+  "offers": [
+    {
+      "id": "cetelem",
+      "name": "Cetelem",
+      "label": "Offre Promo 12m",
+      "rate": 5.49,
+      "months": 12,
+      "insuranceRate": 0.0005
+    },
+    {
+      "id": "cofidis",
+      "name": "Cofidis",
+      "label": "Promo 12m",
+      "rate": 4.2,
+      "months": 12,
+      "insuranceRate": 0.0005
+    },
+    {
+      "id": "bourso",
+      "name": "BoursoBank",
+      "label": "Prêt Perso",
+      "rate": 4.9,
+      "months": 36,
+      "insuranceRate": 0.0004
+    },
+    {
+      "id": "sg",
+      "name": "SG / Marché",
+      "label": "Baromètre 36m",
+      "rate": 0.9,
+      "months": 36,
+      "insuranceRate": 0.0006
+    }
+  ]
+}
