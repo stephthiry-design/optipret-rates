@@ -1,0 +1,34 @@
+name: Mise a jour nocturne des taux
+
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-rates:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Recuperation du depot
+        uses: actions/checkout@v4
+
+      - name: Installation de Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installation des dependances
+        run: pip install -r requirements.txt
+
+      - name: Execution du robot de veille
+        run: python scraper.py
+
+      - name: Sauvegarde du fichier taux.json
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add taux.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Mise a jour automatique des taux" && git push)
