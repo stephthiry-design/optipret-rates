@@ -1,11 +1,11 @@
 {
-  "updated_at": "30/12/2026",
+  "updated_at": "31/12/2026",
   "offers": [
     {
       "id": "cetelem",
       "name": "Cetelem",
       "label": "Offre Promo 12m",
-      "rate": 5.49,
+      "rate": 5.36,
       "months": 12,
       "insuranceRate": 0.0005
     },
